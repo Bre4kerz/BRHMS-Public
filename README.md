@@ -7,6 +7,38 @@ React, Vite, TypeScript y Tailwind sobre Supabase (Auth, PostgreSQL con RLS,
 Storage y Edge Functions). El reloj checador BioStar 2 se conecta con
 `connector/`.
 
+## Capturas
+
+Todos los datos de las capturas son inventados: empresas, personas, correos e IP.
+
+**Inicio:** registro de asistencia, vacaciones disponibles y solicitudes recientes.
+
+![Inicio](docs/capturas/inicio.jpg)
+
+**Vacaciones:** solicitudes y su seguimiento.
+
+![Vacaciones](docs/capturas/vacaciones.jpg)
+
+**Calendario de equipo:** ausencias autorizadas y días festivos.
+
+![Calendario de equipo](docs/capturas/calendario.jpg)
+
+**Autorizaciones:** entradas manuales y solicitudes por resolver.
+
+![Autorizaciones](docs/capturas/autorizaciones.jpg)
+
+**Departamentos:** miembros y cadena de aprobación.
+
+![Departamentos](docs/capturas/departamentos.jpg)
+
+**Reportes:** faltas, permisos y retardos por persona y área.
+
+![Reportes](docs/capturas/reportes.jpg)
+
+**En el celular**
+
+<img src="docs/capturas/celular.jpg" alt="Vista en el celular" width="300">
+
 ## Antes de usarlo
 
 Esta copia no trae datos: todo lo específico son ejemplos que debes cambiar.
