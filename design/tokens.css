@@ -1,0 +1,90 @@
+/* Variables de color, tipografía y radios de BRHMS. */
+
+:root {
+  color-scheme: dark;
+
+  /* color — space-separated RGB channels so Tailwind's rgb(var(..) / <alpha-value>) can apply opacity */
+  --color-raised: 40 54 63;
+  --color-bg: 12 19 23;
+  --color-surface: 24 34 41;
+  --color-surface-inverse: 106 205 238;
+  --color-border: 52 66 75;
+  --color-border-input: 120 138 149;
+  --color-text: 233 238 241;
+  --color-text-muted: 182 195 203;
+  --color-accent: 106 205 238;
+  --color-on-accent: 6 34 45;
+  --color-danger: 255 149 154;
+  --color-success: 110 210 165;
+  --color-warning: 242 186 88;
+
+  /* cables detrás del vidrio (components/glass/GlassBackdrop.tsx) */
+  --band-1: 26 54 68;
+  --band-2: 35 74 92;
+  --band-3: 29 120 150;
+
+  /* font */
+  --font-sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-digital: "DSEG7 Classic", "IBM Plex Mono", ui-monospace, monospace;
+
+  /* type */
+  --text-xs-size: 12px;  --text-xs-line: 16px;  --text-xs-weight: 500;
+  --text-sm-size: 14px;  --text-sm-line: 20px;  --text-sm-weight: 400;
+  --text-base-size: 16px; --text-base-line: 24px; --text-base-weight: 400;
+  --text-lg-size: 18px;  --text-lg-line: 26px;  --text-lg-weight: 500;
+  --text-xl-size: 20px;  --text-xl-line: 28px;  --text-xl-weight: 600;
+  --text-display-size: 40px; --text-display-line: 44px; --text-display-weight: 500;
+
+  /* space (4/8 scale) */
+  --space-0: 0px;  --space-1: 4px;  --space-2: 8px;  --space-3: 12px;
+  --space-4: 16px; --space-5: 24px; --space-6: 32px; --space-7: 48px; --space-8: 64px;
+
+  /* radius */
+  --radius-sm: 6px;
+  --radius-md: 6px;
+  --radius-lg: 10px;
+  --radius-pill: 999px;
+
+  /* shadow */
+  --shadow-card: inset 0 1px 0 rgb(255 255 255 / .12), inset 0 -1px 0 rgb(255 255 255 / .05), 0 1px 2px rgb(0 0 0 / .16), 0 18px 40px -22px rgb(0 0 0 / .6);
+  --shadow-pop: inset 0 1px 0 rgba(255,255,255,.08), 0 2px 4px rgba(0,0,0,.3), 0 20px 48px -20px rgba(0,0,0,.65);
+
+  /* motion */
+  --motion-fast: 120ms;
+  --motion-base: 200ms;
+  --motion-ease: cubic-bezier(.22, 1, .36, 1);
+}
+
+/*
+  Modo claro: activado poniendo la clase "light" en <html> (ver
+  src/lib/theme.ts y el script inline de index.html que la aplica antes
+  del primer paint). Mismo nombre de variable, valor distinto -- nada en
+  tailwind.tokens.js ni en los componentes necesita saber que existe.
+
+  Paleta compartida con DS y Tik.
+*/
+:root.light {
+  color-scheme: light;
+
+  --color-raised: 228 235 239;
+  --color-bg: 220 228 232;
+  --color-surface: 255 255 255;
+  --color-surface-inverse: 10 95 127;
+  --color-border: 200 211 218;
+  --color-border-input: 110 128 140;
+  --color-text: 19 33 42;
+  --color-text-muted: 68 86 97;
+  --color-accent: 10 95 127;
+  --color-on-accent: 255 255 255;
+  --color-danger: 168 31 43;
+  --color-success: 16 100 70;
+  --color-warning: 116 73 0;
+
+  --shadow-card: inset 0 1px 0 rgb(255 255 255 / .75), 0 1px 2px rgb(19 33 42 / .16), 0 18px 40px -22px rgb(19 33 42 / .6);
+  --shadow-pop: 0 8px 24px rgba(0,0,0,.06);
+
+  --band-1: 198 212 219;
+  --band-2: 180 200 210;
+  --band-3: 111 188 214;
+}

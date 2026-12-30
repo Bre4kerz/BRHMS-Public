@@ -1,0 +1,13 @@
+{
+  "name": "brhms-clock-connector",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Conector local entre el reloj checador BioStar 2 y BRHMS (Supabase)",
+  "type": "module",
+  "engines": { "node": ">=20.6" },
+  "scripts": {
+    "start": "node --env-file=.env src/index.mjs",
+    "once": "node --env-file=.env src/index.mjs --once",
+    "test": "node --test test/*.test.mjs"
+  }
+}

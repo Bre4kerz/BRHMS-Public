@@ -1,0 +1,59 @@
+/* Interfaz anterior: fondo gris, tarjetas blancas planas y menú lateral oscuro. */
+html[data-boring]:root {
+  color-scheme: light;
+  --color-raised: 238 240 243;
+  --color-bg: 238 238 238;
+  --color-surface: 255 255 255;
+  --color-surface-inverse: 44 91 232;
+  --color-border: 221 221 221;
+  --color-border-input: 150 160 170;
+  --color-text: 34 34 34;
+  --color-text-muted: 85 102 119;
+  --color-accent: 44 91 232;
+  --color-on-accent: 255 255 255;
+  --color-danger: 185 28 28;
+  --color-success: 11 121 107;
+  --color-warning: 163 95 0;
+  --radius-lg: 6px;
+  --shadow-card: none;
+  --shadow-pop: none;
+}
+
+html[data-boring] :is(.shadow-card, .shadow-pop, .liquid-glass) {
+  background: rgb(var(--color-surface));
+  border: 1px solid rgb(var(--color-border));
+  box-shadow: none;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+html[data-boring] .liquid-glass__tint { display: none; }
+html[data-boring] .glass-bar {
+  background: rgb(var(--color-surface));
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+html[data-boring] aside.glass-bar {
+  --color-bg: 43 48 56;
+  --color-surface: 43 48 56;
+  --color-border: 67 74 85;
+  --color-text: 255 255 255;
+  --color-text-muted: 160 174 188;
+  --color-accent: 122 160 255;
+  background: #2b3038;
+  color: #fff;
+}
+html[data-boring] aside.glass-bar [aria-current='page'] { background: #2c5be8; color: #fff; box-shadow: none; }
+html[data-boring] aside.glass-bar [aria-current='page'] svg { color: #fff; }
+/* El logo del menú oscuro sí es el claro */
+html[data-boring]:root aside .logo-dark { display: inline; }
+html[data-boring]:root aside .logo-light { display: none; }
+
+html[data-boring] .boring-btn { background: rgb(44 91 232 / 0.14); box-shadow: inset 0 0 0 1px rgb(44 91 232 / 0.6); }
+
+html[data-boring] .glass-backdrop,
+html[data-boring] :is(button, a) > canvas,
+html[data-boring] .glass::before,
+/* Solo los brillos: el contenido de la tarjeta (p. ej. el login) también usa z-[1]. */
+html[data-boring] .liquid-glass .absolute[class*='z-[1]'] { display: none; }
+html[data-boring] body { font-family: Roboto, 'Segoe UI', Arial, sans-serif; }

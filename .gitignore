@@ -1,0 +1,17 @@
+node_modules/
+dist/
+*.log
+
+# Secrets: URL/anon/service-role keys del proyecto Supabase, nunca al repo.
+app/.env
+app/.env.*.local
+app/.supabase-db-password.tmp
+app/.supabase-create-output.tmp
+app/supabase/.temp/
+
+# Contraseñas de prueba generadas con scripts/reset-test-passwords.mjs, nunca al repo.
+app/credenciales-prueba.csv
+
+# Conector del reloj: credenciales de BioStar y token.
+connector/.env
+connector/*.pem
