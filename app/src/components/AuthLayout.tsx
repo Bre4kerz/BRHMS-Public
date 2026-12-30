@@ -29,7 +29,7 @@ export function AuthLayout({ title, description, children }: {
             Permisos, vacaciones, asistencia y tus formatos firmados en un solo lugar
           </p>
         </div>
-        <p className="absolute bottom-10 text-xs text-text-muted">Developed by Bre4kerz, 2026</p>
+        <p className="absolute bottom-10 text-xs text-text-muted">Developed by Federico Arredondo, 2026</p>
       </section>
 
       <main className="flex items-center justify-center overflow-x-clip px-4 py-10 sm:px-10">
@@ -55,7 +55,7 @@ export function AuthLayout({ title, description, children }: {
 
               {children}
 
-              <p className="mt-10 text-center text-xs text-text-muted lg:hidden">Developed by Bre4kerz, 2026</p>
+              <p className="mt-10 text-center text-xs text-text-muted lg:hidden">Developed by Federico Arredondo, 2026</p>
             </div>
           </BorderGlow>
         </LiquidGlass>
