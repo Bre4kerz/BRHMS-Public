@@ -32,3 +32,8 @@ npm run dev
 - [Operación y despliegue](docs/OPERATIONS.md)
 - [Modelo de seguridad](docs/SECURITY.md)
 - [Conector del reloj](connector/README.md)
+
+## Licencia
+
+[MIT](LICENSE). Algunas piezas visuales son de terceros y conservan su licencia:
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
